@@ -1,0 +1,1 @@
+> Das offizielle Glossar zur Swiss Digital Infrastructure
